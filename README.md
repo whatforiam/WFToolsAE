@@ -56,12 +56,17 @@
 
 ## Установка
 
-1. Скачай установщик в [Releases](https://github.com/whatforiam/WFToolsAE/releases) (или с [сайта](https://wftoolsae.ru)) — **`WFToolsAE_Installer.exe`**.
+**Вариант 1 - установщик (рекомендуется):**
+1. Скачай **`WFToolsAE_Installer.exe`** в [Releases](https://github.com/whatforiam/WFToolsAE/releases) (или с [сайта](https://wftoolsae.ru)).
 2. Запусти его и следуй шагам (нужны права администратора).
-3. Открой After Effects.
-4. `Window → Extensions → WFToolsAE`
+3. Открой After Effects: `Window → Extensions → WFToolsAE`.
 
-Обновления расширение подхватывает само: при запуске проверяет версию и предлагает обновиться.
+**Вариант 2 - вручную из архивов:**
+1. Скачай архивы обновления (`*.tar.zst`) из последнего релиза обновления и архивы статики (`static_*.tar.zst`) из релиза [`static`](https://github.com/whatforiam/WFToolsAE/releases/tag/static).
+2. Распакуй всё в `%APPDATA%\Adobe\CEP\extensions\WFToolsAE` (zstd + tar или 7-Zip).
+3. Перезапусти After Effects.
+
+Статику (модели и рантаймы) достаточно поставить один раз - потом поверх кладутся только архивы обновления.
 
 **Требования:** Windows 10/11 · After Effects CC 2015 и новее · любая современная видеокарта (NVIDIA / AMD / Intel) с поддержкой Vulkan.
 
@@ -83,7 +88,7 @@
 
 **Не сломает ли проект?** Нет — создаются новые композиции и слои, исходники не трогаются. Всё откатывается через undo.
 
-**Как обновиться?** Расширение само сообщит об обновлении при запуске, либо скачай новый установщик здесь или на сайте.
+**Как обновиться?** Скачай новый установщик здесь или на сайте и запусти его поверх.
 
 ## Полезные ссылки
 
@@ -100,7 +105,8 @@
 
 Everything runs **locally on your GPU** — no clouds, no internet required.
 
-**Install:** download `WFToolsAE_Installer.exe` from [Releases](https://github.com/whatforiam/WFToolsAE/releases) → run it → in After Effects go to `Window → Extensions → WFToolsAE`.
+**Install (option 1):** download `WFToolsAE_Installer.exe` from [Releases](https://github.com/whatforiam/WFToolsAE/releases) → run it → in After Effects go to `Window → Extensions → WFToolsAE`.
+**Install (option 2, manual):** download the update archives (`*.tar.zst`) from the latest release and the static archives (`static_*.tar.zst`) from the [`static`](https://github.com/whatforiam/WFToolsAE/releases/tag/static) release, unpack everything into `%APPDATA%\Adobe\CEP\extensions\WFToolsAE` (zstd + tar or 7-Zip), then restart After Effects. Static parts (models/runtimes) need to be installed only once.
 
 If Windows SmartScreen warns you about an unsigned installer, choose **More info → Run anyway**. The installer is a standard Inno Setup package that only unpacks the extension into `%APPDATA%\Adobe\CEP\extensions\WFToolsAE`.
 
